@@ -10,6 +10,140 @@ const PROJECTS = {
     {
     id: 1,
 
+    title: "WeatherWise",
+
+    category: "Weather Forecast & Climate Telemetry",
+
+    description:
+        "A responsive weather forecasting application that provides real-time weather conditions, global city search, climate telemetry, interactive weather analytics, and five-day forecasts using free weather APIs.",
+
+    image: "assets/images/projects/weatherwise/cover.png",
+
+    gallery: [
+        "assets/images/projects/weatherwise/cover.png",
+        "assets/images/projects/weatherwise/forecast.png",
+        "assets/images/projects/weatherwise/monitor.png"
+
+    ],
+
+    technologies: [
+        "React",
+        "Vite",
+        "JavaScript",
+        "Chart.js",
+        "Open-Meteo API",
+        "CSS3"
+    ],
+
+    features: [
+        "Global City Search",
+        "Real-Time Weather Information",
+        "Five-Day Weather Forecast",
+        "Climate Telemetry Dashboard",
+        "Interactive Weather Charts",
+        "Temperature Unit Conversion",
+        "Location-Based Weather",
+        "Responsive Interface"
+    ],
+
+    github: "https://github.com/Rahul-G23/WeatherWise",
+
+    live: "https://weather-wise-delta-silk.vercel.app/",
+
+    year: "2026"
+        },
+
+    {
+    id: 2,
+
+    title: "TaskNest",
+
+    category: "Personal Productivity Web Application",
+
+    description:
+        "A modular, offline-first personal productivity application designed to organize daily tasks, track productivity, manage schedules, and improve time management through interactive dashboards and analytics.",
+
+    image: "assets/images/projects/tasknest/cover.png",
+
+    gallery: [
+        "assets/images/projects/tasknest/cover.png",
+        "assets/images/projects/tasknest/sign-in-page.png"
+    ],
+
+    technologies: [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Chart.js",
+        "Local Storage"
+    ],
+
+    features: [
+        "Task Creation and Management",
+        "User-Based Data Isolation",
+        "Interactive Productivity Dashboard",
+        "Monthly Calendar Scheduling",
+        "Productivity Analytics",
+        "Pomodoro Focus Timer",
+        "JSON Data Import and Export",
+        "Dark and Light Theme"
+    ],
+
+    github: "https://github.com/Rahul-G23/TaskNest",
+
+    live: "https://task-nest-rose.vercel.app/",
+
+    year: "2026"
+        },
+
+    {
+    id: 3,
+
+    title: "CivicLens",
+
+    category: "AI-Powered Civic Management Platform",
+
+    description:
+        "An AI-powered municipal grievance management platform that converts unstructured citizen complaints into structured, prioritized, and department-specific reports using multilingual AI processing and intelligent complaint analysis.",
+
+    image: "assets/images/projects/civiclens/cover.png",
+
+    gallery: [
+        "assets/images/projects/civiclens/cover.png",
+        "assets/images/projects/civiclens/dashboard.png",
+        "assets/images/projects/civiclens/loggin.png"
+    ],
+
+    technologies: [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "Google Gemini API"
+    ],
+
+    features: [
+        "Multilingual Complaint Processing",
+        "AI-Based Issue Classification",
+        "Automatic Severity Assessment",
+        "Departmental Complaint Routing",
+        "Duplicate Complaint Detection",
+        "Citizen and Admin Dashboards",
+        "Complaint Tracking and Analytics"
+    ],
+
+    github: "https://github.com/Rahul-G23/Prompt-to-Product-TechHabba",
+
+    live: "https://prompt-to-product-tech-habba.vercel.app/",
+
+    year: "2026"
+        },
+
+    {
+    id: 4,
+
     title: "Project Management App",
 
     category: "Full-Stack Web Application",
@@ -50,7 +184,7 @@ const PROJECTS = {
         },
 
         {
-            id: 2,
+            id: 5,
 
             title: "Page Pulse",
 
@@ -92,7 +226,7 @@ const PROJECTS = {
         },
 
         {
-            id: 3,
+            id: 6,
 
             title: "Virus Contamination Simulator",
 
@@ -138,7 +272,7 @@ const PROJECTS = {
         },
 
         {
-            id: 4,
+            id: 7,
 
             title: "Industrial Manufacturing Stock Management System",
 
@@ -179,7 +313,7 @@ const PROJECTS = {
         },
 
         {
-            id: 5,
+            id: 8,
 
             title: "ExamVerse AI",
 
@@ -223,7 +357,7 @@ const PROJECTS = {
         },
 
         {
-            id: 6,
+            id: 9,
 
             title: "KawachYatri",
 
@@ -265,7 +399,7 @@ const PROJECTS = {
         },
 
         {
-            id: 7,
+            id: 10,
 
             title: "Tower Defense Game",
 
