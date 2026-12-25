@@ -5,38 +5,34 @@ const CERTIFICATIONS = {
     title: "Certifications & Courses",
 
     subtitle:
-        "Professional certifications and continuous learning that strengthen my knowledge in Artificial Intelligence, Data Science, Programming, Productivity, and Software Development.",
+        "Professional certifications and continuous learning that strengthen my knowledge in Networking, Artificial Intelligence, Programming, Productivity, and Software Development.",
 
     items: [
 
         {
             id: 1,
 
-            title: "Moving from Data Analytics to Data Science",
+            title: "Network Fundamentals 101",
 
-            issuer: "LinkedIn Learning",
+            issuer: "Infosys Springboard",
 
             year: "2026",
 
-            status: "Ongoing",
+            status: "Completed",
 
             description:
-                "Currently pursuing a comprehensive learning path focused on transitioning from Data Analytics to Data Science, covering data visualization, programming, machine learning, and statistical analysis.",
+                "Successfully completed the Network Fundamentals 101 course from November 30, 2026 to December 7, 2026, building foundational knowledge of computer networking concepts.",
 
-            pdf: [],
+            pdf: [
+                "assets/certificates/Network-Fundamentals.pdf"
+            ],
 
             credential: "",
 
             skills: [
-                "Data Analytics",
-                "Data Science",
-                "Machine Learning",
-                "Python",
-                "Statistics",
-                "SQL",
-                "R Programming",
-                "Tableau",
-                "Power BI"
+                "Computer Networks",
+                "Network Fundamentals",
+                "Networking Concepts"
             ]
 
         },
@@ -63,7 +59,6 @@ const CERTIFICATIONS = {
                 "assets/certificates/RPA.pdf",
                 "assets/certificates/Deep-Learning.pdf",
                 "assets/certificates/Data-Science.pdf"
-
             ],
 
             credential: "",
