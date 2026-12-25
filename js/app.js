@@ -2,7 +2,7 @@ async function initializeApp() {
 
     await loadAllComponents();
 
-        initializeTheme();
+    initializeTheme();
 
     initializeNavbar();
 
@@ -19,6 +19,8 @@ async function initializeApp() {
     initializeSkills();
 
     initializeProjects();
+
+    initializeInternship();
 
     initializeInnovation();
 

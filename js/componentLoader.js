@@ -11,21 +11,26 @@ async function loadComponent(id, path) {
         const container = document.getElementById(id);
 
         if (!container) {
-            console.error(`❌ Container NOT FOUND: ${id}`);
+
+            console.error(`Container NOT FOUND: ${id}`);
+
             return;
+
         }
 
         const response = await fetch(path);
 
         if (!response.ok) {
+
             throw new Error(`Unable to load: ${path}`);
+
         }
 
         const html = await response.text();
 
         container.innerHTML = html;
 
-        console.log(`✅ Loaded: ${id}`);
+        console.log(`Loaded: ${id}`);
 
     } catch (error) {
 
@@ -105,38 +110,5 @@ async function loadAllComponents() {
         )
 
     ]);
-
-}
-async function loadComponent(id, path) {
-
-    console.log("Loading:", id);
-
-    const container = document.getElementById(id);
-
-    if (!container) {
-        console.error("❌ Missing container:", id);
-        return;
-    }
-
-    try {
-
-        const response = await fetch(path);
-
-        if (!response.ok) {
-            console.error("❌ Cannot load:", path);
-            return;
-        }
-
-        const html = await response.text();
-
-        container.innerHTML = html;
-
-        console.log("✅ Loaded:", id);
-
-    } catch (err) {
-
-        console.error(err);
-
-    }
 
 }
