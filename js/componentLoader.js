@@ -75,6 +75,11 @@ async function loadAllComponents() {
         ),
 
         loadComponent(
+            "internship-container",
+            "components/sections/internship.html"
+        ),
+
+        loadComponent(
             "innovation-container",
             "components/sections/innovation.html"
         ),
